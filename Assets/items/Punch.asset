@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f073e88e3c90254ab3ad91aae4a094c, type: 3}
+  m_Name: Punch
+  m_EditorClassIdentifier: Assembly-CSharp::SuitcaseItem
+  move: 3
+  icon: {fileID: 21300000, guid: 7e2523bdcfb92cf4a828dd543f285b50, type: 3}
+  damage: 15
+  range: 5
+  castTime: 0.8
+  launchSpeed: 6
+  lift: 2
+  minorDebuffSeconds: 0.4
+  droppedOrbColor: {r: 1, g: 0.75, b: 0.2, a: 1}
+  shockTargetProportion: 0.5
+  shockStunSeconds: 1.25
+  bombPrefab: {fileID: 0}
+  projectileSpeed: 14
+  splashDamageFraction: 0.4
+  explosionMagnitude: 6
+  bombHomingDuration: 0.45
+  bombHomingTurnRate: 270
+  bombAngularImpulse: 6
+  blockRange: 2.5
+  blockHalfAngle: 35
+  blockEnemyPush: 3
+  blockPlayerRecoil: 2.5
+  windTravelDirection: {x: 0, y: 0, z: 1}
+  windTravelDistance: 5
+  windTravelSpeed: 5
+  windSliceRadius: 1.8
+  windTickInterval: 0.2
+  windKnockback: 4
+  heldGustRange: 3
+  heldGustHalfWidth: 0.8
+  heldGustDamage: 3
+  heldGustKnockback: 8
+  perfectPunchHitboxSize: {x: 5, y: 3, z: 3}
+  perfectPunchDamage: 35
+  perfectPunchForce: 18
+  heldPunchHitboxSize: {x: 2.5, y: 1.5, z: 1.5}
+  heldPunchDamage: 12
+  heldPunchForce: 7

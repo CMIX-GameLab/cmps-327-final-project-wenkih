@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "parry",
+    "maps": [
+        {
+            "name": "parry",
+            "id": "9f45ed6c-bba6-49a2-b33b-a9446baf179c",
+            "actions": [
+                {
+                    "name": "New action",
+                    "type": "Button",
+                    "id": "cfcc56eb-844c-476c-8f91-49e64e0b5711",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "727766ac-70f8-4462-b17a-5064bb330a48",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "New action",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
